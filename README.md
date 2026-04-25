@@ -6,7 +6,9 @@ Despliegue de un servidor OpenVPN en AWS utilizando una instancia EC2 con Ubuntu
 
 # 🏗 Arquitectura
 
-Cliente → Internet → OpenVPN Server (EC2) → VPC AWS
+<p align="center">
+  <img src="openvpn-architecture.png" width="900">
+</p>
 
 ---
 
